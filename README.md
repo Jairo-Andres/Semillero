@@ -106,7 +106,7 @@ flutter run -d windows
 Para correr las pruebas:
 
 ```bash
-flutter test
+flutter test test/machine_dao_test.dart
 ```
 
 La aplicación lee dos archivos de la carpeta desde donde se abre, y los crea si no existen:
@@ -142,8 +142,7 @@ test/                Pruebas de máquinas
 
 - El *job shop* clásico se reconoce, pero todavía no se puede programar. El flexible sí.
 - Algunas reglas están registradas, pero aún no tienen algoritmo: ATCS en una máquina, MINSLACK en *open shop* y el genético en *open shop* y en las dos plantas flexibles.
-- En Linux no compila tal como está: `orders_service.dart` importa `flow_shop_Adapter.dart` y el archivo se llama `flow_shop_adapter.dart`. Windows no distingue mayúsculas en los nombres de archivo.
-- Hay tres pruebas y solo cubren máquinas. Los algoritmos no tienen pruebas automáticas.
+- Hay tres pruebas y solo cubren máquinas: dos pasan y la de `machine_use_cases_test.dart` no compila, porque importa un caso de uso que ya no existe. Los algoritmos no tienen pruebas automáticas.
 
 ## Licencia
 
